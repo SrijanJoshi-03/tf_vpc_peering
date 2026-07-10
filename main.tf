@@ -91,7 +91,7 @@ resource "aws_security_group" "sg_Vpc_A" {
     from_port   = 22
     to_port     = 22
     protocol    = "TCP"
-    cidr_blocks = ["49.180.120.203/32"]
+    cidr_blocks = ["${var.my_ip}"]
   }
   ingress {
     from_port   = 1
@@ -254,7 +254,7 @@ resource "aws_security_group" "sg_Vpc_B" {
     from_port   = 22
     to_port     = 22
     protocol    = "TCP"
-    cidr_blocks = ["49.180.120.203/32"]
+    cidr_blocks = ["${var.my_ip}"]
   }
 
 
