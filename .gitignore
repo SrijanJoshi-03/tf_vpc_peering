@@ -27,3 +27,5 @@ variable.tf
 version.tf
 terraform.tfvars
 .terraform.lock.hcl
+locals.tf
+output.tf
